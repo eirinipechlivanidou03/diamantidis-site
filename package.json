@@ -1,0 +1,9 @@
+{
+  "name": "diamantidis-site",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Ιστοσελίδα ασφαλιστικού & επενδυτικού συμβούλου",
+  "devDependencies": {
+    "@playwright/cli": "^0.1.25"
+  }
+}
